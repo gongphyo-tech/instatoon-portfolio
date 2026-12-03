@@ -20,10 +20,13 @@ const 링크모음 = {
   스레드:       "https://www.threads.com/@greego_toon",
 
   // 협업 프로젝트 — 인스타그램 게시물 주소 (게시물이 내려가면 "" 로 비워 주세요)
+  메디큐브:     "https://www.instagram.com/p/DgQ6uGAHwdE/",
+  피토틱스:     "https://www.instagram.com/p/DfgD6IIH8By/",
   훤우추석:     "https://www.instagram.com/p/DdPyrxTn4NQ/",
-  림데이:       "https://www.instagram.com/p/DbmPfKYH1OB/",
+  아이허브:     "https://www.instagram.com/reel/DZ6FNHCTJGb/",
   한율:         "https://www.instagram.com/reel/DRtOVNtkXzz/",
   아이엔젤:     "https://www.instagram.com/reel/DSNAS1NEdOK/",
+  // 림데이(2026.8.3 게시물): 2026-12-03 확인 시 게시물이 내려가 뺐어요. 예전 주소 https://www.instagram.com/p/DbmPfKYH1OB/
   // 오브먼트(2026.7.14 게시물): 2026-10-25 확인 시 열리지 않아 뺐어요. 예전 주소 https://www.instagram.com/p/DayvJkyH0pA/
 };
 
