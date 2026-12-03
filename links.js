@@ -18,6 +18,7 @@ const 링크모음 = {
   인스타그램:   "https://www.instagram.com/greego_toon/",
   인스타DM:     "https://ig.me/m/greego_toon", // 누르면 그리고툰 DM 창이 바로 열려요
   스레드:       "https://www.threads.com/@greego_toon",
+  실버계정:     "https://www.instagram.com/greegotoon_silver/", // 그리고툰 실버 (별도 계정)
 
   // 협업 프로젝트 — 인스타그램 게시물 주소 (게시물이 내려가면 "" 로 비워 주세요)
   메디큐브:     "https://www.instagram.com/p/DgQ6uGAHwdE/",

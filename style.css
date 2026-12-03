@@ -129,6 +129,7 @@ small { font-size: .82em; }
 .about-meta div { display: flex; gap: 12px; font-size: 15px; }
 .about-meta dt { color: var(--muted); min-width: 36px; }
 .about-meta dd { margin: 0; }
+.about-meta a { color: var(--coral-text); font-weight: 600; text-underline-offset: 3px; }
 .tags { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tags li { background: var(--cream); padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; }
 .strengths { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
